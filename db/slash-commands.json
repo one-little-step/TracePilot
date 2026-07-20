@@ -1,0 +1,37 @@
+[
+  {
+    "id": "default-error-trace",
+    "command": "/error-trace",
+    "description": "Trace the root cause of all errors in this trace",
+    "instruction": "Find all error spans in this trace. For each error, walk the parent chain to identify the root cause. Use the error-backtracking skill. Highlight the causal chain nodes using the highlight_nodes tool.",
+    "icon": "🔍"
+  },
+  {
+    "id": "default-explain",
+    "command": "/explain",
+    "description": "Explain what this trace represents (overview)",
+    "instruction": "Provide a comprehensive overview of this trace: what it represents, its structure, key spans, overall purpose, and any notable patterns. Use the schema-inspection skill.",
+    "icon": "📖"
+  },
+  {
+    "id": "default-tokens",
+    "command": "/tokens",
+    "description": "Analyze token usage across all LLM calls",
+    "instruction": "Analyze the token usage across all LLM calls in this trace. Show total input/output tokens, identify which calls consumed the most, and suggest optimizations.",
+    "icon": "🪙"
+  },
+  {
+    "id": "default-slowest",
+    "command": "/slowest",
+    "description": "Find the slowest spans and bottlenecks",
+    "instruction": "Find the slowest spans in this trace. Identify bottlenecks by comparing each span's duration to its siblings. Highlight the top 5 slowest spans using the highlight_nodes tool.",
+    "icon": "⏱️"
+  },
+  {
+    "id": "default-current",
+    "command": "/current",
+    "description": "Analyze the currently selected node (@current)",
+    "instruction": "Analyze the currently selected node (@current). Explain what it does, its inputs/outputs, status, and how it fits in the overall trace flow. If it has an error, trace the root cause.",
+    "icon": "📍"
+  }
+]
